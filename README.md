@@ -192,7 +192,7 @@ On Windows, Azure HTTPS uses the system certificate store; the companion
 also receives the custom CA option for its HTTPS requests.
 
 By default, the signature is timestamped against Microsoft's free TSA at
-`http://timestamp.acs.microsoft.com/timestamping/RFC3161`.  This is
+`http://timestamp.acs.microsoft.com`.  This is
 **strongly recommended** because Azure Artifact Signing issues short-lived
 certificates. A trusted timestamp allows verification after the signing
 certificate expires, subject to certificate trust, revocation, and the
